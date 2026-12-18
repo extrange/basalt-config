@@ -10,5 +10,3 @@
 *.bak
 build-result.txt
 
-# Live config contains tailnet addresses; only the sanitized template is tracked
-/models/basalt_config-iq4xs-bf16ple-nvfp4-512k-t10.json

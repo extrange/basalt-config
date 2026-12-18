@@ -34,9 +34,9 @@
   "port": 8080,
   "host": "0.0.0.0",
   "allowed-host": [
-   "<tailscale-ip>",
+   "100.99.130.122",
    "zephyr",
-   "zephyr.<tailnet>.ts.net"
+   "zephyr.tail96daa.ts.net"
   ],
   "request-lines": true
  }
