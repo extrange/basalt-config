@@ -24,7 +24,7 @@ are deliberately not tracked; see `.gitignore`. Day-to-day details live in
 
 ## Current configuration
 
-`models/basalt_config-iq4xs-bf16ple-nvfp4-512k-t10.json`:
+`models/basalt_config-iq4xs-bf16ple-nvfp4-512k-t10.json` (live copy, untracked; `.json.example` is the public template):
 
 | Setting | Value |
 |---|---|
@@ -58,7 +58,7 @@ applied).
 ## Notes
 
 - No API key is set; reachability is limited by the config's `allowed-host`
-  list. Keep this repo private if you push it (it contains local addresses).
+  list. This repo is public: the live config (with tailnet addresses) is untracked; only the sanitized `.json.example` template is versioned. Keep real addresses, keys, and tokens out of commits.
 - Remote (SSH) starts must be detached (`Win32_Process.Create`), or the
   server dies with the session. `.\serve-basalt.ps1` already guards against
   duplicate starts.
