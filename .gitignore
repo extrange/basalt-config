@@ -1,0 +1,11 @@
+# Nested checkout with its own repo, and the build toolchain
+/Basalt-Ada/
+/tools/
+
+# Model pack and generated state (re-downloaded / regenerated, not configuration)
+/models/*.basalt
+/models/*.prof
+/models/*.totals.json
+*.log
+*.bak
+build-result.txt
